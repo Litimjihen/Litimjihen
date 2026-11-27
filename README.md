@@ -1,74 +1,41 @@
-# Hi there, I'm Jihen LITIM! 👋
+Hi, I'm Jihen Litim 👋
 
-## 🎓 About Me
-- 🔬 MSc Student in **Artificial Intelligence applied to Business** at [Aivancity Paris](https://www.aivancity.ai/)
-- 💼 Former **Embedded Systems Engineer** at Capgemini Engineering (2023-2024)
-- 🌱 Currently learning: **Deep Learning**, **NLP**, **MLOps**
-- 🎯 Looking for: **Data Scientist CDI** (Starting october 2026)
-- 📍 Based in Paris, France 🇫🇷
+Embedded AI Engineer, edge deployment. I make neural networks run efficiently on resource-constrained hardware, from training in Python to optimized inference in C/C++.
 
-## 🛠️ Tech Stack
+💼 2 years as an embedded software engineer at Capgemini Engineering (2023–2025), on safety-critical avionics software (DO-178C)
+🎓 M.Sc. in Artificial Intelligence for Business, Aivancity Paris (2026); thesis on energy-efficient model compression for microcontrollers
+🛠️ Engineering degree in Electrical Engineering, ENSIT Tunis (2023)
+🎯 Open to Edge AI / embedded ML engineer and embedded software engineer roles, available immediately
+📍 Paris area, France
+🔋 Featured projects
+Energy-efficient industrial anomaly detection on a microcontroller (M.Sc. thesis)
 
-### Languages
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![C](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Ada](https://img.shields.io/badge/-Ada-02358C?style=flat)
+Compressing an anomaly-detection model to run on an ARM Cortex-M4F microcontroller
 
-### Data Science & Machine Learning
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+Dense autoencoder trained on normal sounds only (MIMII dataset, industrial fans); reconstruction error is the anomaly score
+Compared structured pruning, knowledge distillation and INT8 quantization, with at most 5% relative F1 loss allowed
+Key finding: INT8 cuts Flash but increases RAM, while pruning is the only technique that reduces compute
+Result: 13.7× less Flash (1,076 KB → 78 KB) for the STM32L4R5ZI (Cortex-M4F), within the accuracy budget
+🔗 Repository
+Neuromorphic gesture control for a Unitree Go2
 
-### Big Data & Engineering
-![PySpark](https://img.shields.io/badge/-PySpark-E25A1C?style=flat&logo=apache-spark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/-Hadoop-66CCFF?style=flat&logo=apache-hadoop&logoColor=black)
+HackLab × BRISA Robotics Hackathon, Berlin, November 2026 · Durance AI challenge
 
-### Data Visualization
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logo=power-bi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557c?style=flat)
-![Seaborn](https://img.shields.io/badge/-Seaborn-3776AB?style=flat)
+Show the robot dog a heart, and it answers with a heart. ❤️ A Prophesee event camera feeds a spiking neural network on an AMD Kria KV260 FPGA (under 0.2 ms per frame), and a ROS 2 bridge turns gestures into commands for the robot.
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+Team result: 98.7% accuracy on four gestures from unseen people, with zero wrong reactions in our tests; the original benchmark went from 60.5% to 79.7% on the same board
+My part: training pipeline, network architecture comparison, and quantization-aware training experiments for the FPGA
+🔗 Repository (fork of the team repository)
+📊 Other projects
+LoRa photovoltaic monitoring (CIPEM internship, 2023): STM32F407 + SX1278 at 433 MHz, timer-driven ADC sensing node and LoRa receiver, with visualization on ThingSpeak
+🛠️ Tech stack
 
-## 📊 Featured Projects
+Edge AI & model optimization: quantization (post-training & QAT), pruning, knowledge distillation · CNN, RNN/LSTM, autoencoders, YOLO, spiking neural networks · PyTorch, TensorFlow, TensorFlow Lite, ONNX, X-CUBE-AI
 
-### 🔍 Household Classification Project
-*Predicting number of children using ML classification models*
-- **Tech Stack**: Python, Scikit-learn, Pandas, Seaborn
-- **Performance**: Accuracy 75% | F1-Score 0.72
-- **Highlights**: Feature engineering, statistical testing (Chi-square, ANOVA), model comparison
-- 🔗 *Coming soon!*
+Embedded systems: ARM Cortex-M (STM32), low-level C, real-time / bare-metal, STM32CubeIDE · FPGA (Kria KV260), ROS 2 · DO-178C · RTRT, Lauterbach TRACE32
 
-### ⚡ Big Data Pipeline with PySpark
-*Distributed data processing system for large-scale analytics*
-- **Tech Stack**: PySpark, Hadoop, SQL
-- **Performance**: 40% reduction in execution time
-- **Highlights**: Parallel aggregations, scalability optimization, business KPIs
-- 🔗 *Coming soon!*
+Programming & data: Python, C/C++, Ada, Git · scikit-learn, Pandas, NumPy
 
-### 🌐 IoT Monitoring System (End-of-studies project)
-*LoRa-based photovoltaic monitoring system*
-- **Tech Stack**: STM32, C/C++, LoRa, ThingSpeak Cloud
-- **Highlights**: Real-time data collection, cloud visualization, IoT protocols (SPI, UART, I2C)
-- 🔗 *Coming soon!*
+📫 Contact
 
-## 📈 GitHub Stats
-
-![Jihen's GitHub stats](https://github-readme-stats.vercel.app/api?username=Litimjihen&show_icons=true&theme=radical)
-
-## 📫 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/litim-jihen-a10ba7239/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jihen.litim@aivancity.education)
-
----
-
-💡 *Open to collaboration on Data Science and Machine Learning projects!*  
-🚀 *Currently seeking a Data Scientist internship to apply my skills in real-world business challenges.*
+LinkedIn Email
